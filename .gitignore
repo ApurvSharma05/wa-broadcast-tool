@@ -1,0 +1,29 @@
+# Contact data and runtime artifacts (NEVER commit)
+*.csv
+*.tsv
+*.xlsx
+*.xml
+*.db
+*.sqlite
+*.sqlite3
+checkpoints/
+state/
+logs/
+dumps/
+ui_dumps/
+backups/
+devices/
+HANDOVER.md
+*.log
+.env
+.env.*
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
